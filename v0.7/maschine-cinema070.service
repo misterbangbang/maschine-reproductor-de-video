@@ -1,0 +1,16 @@
+[Unit]
+Description=Maschine Cinema 0.7 local launcher
+After=local-fs.target
+RequiresMountsFor=/ni
+ConditionPathIsDirectory=/ni/maschine-cinema070
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /ni/maschine-cinema070/bridge070.py
+UMask=0022
+KillMode=mixed
+TimeoutStopSec=100
+Restart=no
+
+[Install]
+WantedBy=multi-user.target

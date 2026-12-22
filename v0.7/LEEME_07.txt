@@ -1,0 +1,16 @@
+MASCHINE CINEMA 0.7 STANDALONE - prueba privada
+Base: 0.6.2 confirmada por el usuario. Reproductor y explorador sin cambios.
+Instalacion: conecta USB Ethernet, SSH activo, SD dentro. Guarda tu proyecto.
+Deja la 0.6.2 activa y regresa a Maschine. Ejecuta INSTALAR_07_USB.cmd.
+Se anade /ni/maschine-cinema070 y una unidad de systemd nueva.
+El sistema raiz se monta temporalmente rw y vuelve a ro. No se flashea, no se cambian binarios NI.
+El servicio arranca inactivo en espera de FILE + SHIFT + boton superior 6.
+No abre Cinema automaticamente al encender. No requiere ordenador ni internet.
+El Custom Resource de 0.6.2 no se modifica. Si lo has desactivado, activalo y RELOAD.
+Prueba antes de apagar, luego apaga normalmente y desconecta el USB del ordenador.
+Enciende, espera a que Maschine cargue y prueba CINEMA. BACK/STOP vuelve a Maschine.
+VER_07_USB.cmd muestra estado y log. DESINSTALAR_07_USB.cmd quita el servicio y su carpeta; conserva el overlay 0.6.2.
+Si vuelves a la 0.6.2, usa su instalador guardado. Para quitar la entrada, desactiva Custom Resources.
+Una actualizacion del firmware puede borrar la unidad nueva y requerir otra instalacion adaptada.
+No se ha cambiado el manejo de las pantallas en esta version: primero verificar arranque autonomo.
+Source/ incluye el codigo fuente y licencias del motor FFmpeg.
